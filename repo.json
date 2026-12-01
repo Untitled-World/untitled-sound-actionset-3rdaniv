@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-sound-actionset-3rdaniv",
+  "kind": "sound_actionset",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-sound-actionset-3rdaniv/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-sound-actionset-3rdaniv/",
+  "status": "planned"
+}
